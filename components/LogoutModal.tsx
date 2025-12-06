@@ -7,7 +7,7 @@ import api, { clearAuthData, getUserData } from '../lib/api';
 
 interface LogoutModalProps {
   visible: boolean;
-  onClose: () => void;
+  onClose: () => void; 
 }
 
 export const LogoutModal: React.FC<LogoutModalProps> = ({ visible, onClose }) => {
